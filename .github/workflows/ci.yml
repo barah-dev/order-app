@@ -2,7 +2,7 @@ name: Automated Testing Pipeline
 
 on:
   push:
-    branches: [main, feature/ci-pipeline]
+    branches: [main, feature/ci-pipeline, feature/api-red-green]
   pull_request:
     branches: [main]
 

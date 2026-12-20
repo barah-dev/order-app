@@ -3,7 +3,7 @@ import { test, expect } from '@playwright/test';
 test('should create an order successfully', async ({ request }) => {
     const response = await request.post('/api/orders', {
         data: {
-            customerId: 'C1',
+            customerId: '202210508',
             quantity: 2,
             unitPrice: 50
         }
@@ -14,7 +14,7 @@ test('should create an order successfully', async ({ request }) => {
     const order = await response.json();
 
     expect(order.id).toBeTruthy();
-    expect(order.customerId).toBe('C1');
+    expect(order.customerId).toBe('202210508');
     expect(order.quantity).toBe(2);
     expect(order.total).toBe(100);
     expect(order.status).toBe('PAID');
